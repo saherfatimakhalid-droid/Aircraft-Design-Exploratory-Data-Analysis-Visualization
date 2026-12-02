@@ -1,54 +1,107 @@
-# Final Project – Exploratory Data Analysis & Visualization
+# Aircraft Design – Exploratory Data Analysis & Visualization
 
-## Overview
+**Author:** Saher Fatima Khalid  
+**Domain:** Aerospace Engineering | Data Analytics | Aircraft Performance  
+**Tools:** R, R Markdown, Statistical Analysis, Data Visualization  
+**Project Type:** Exploratory Data Analysis (EDA)
 
-This project was completed as part of the final assignment for my data analysis course. The goal was to select a dataset of personal interest, explore it using R, and present findings through clear visualizations and statistical analysis.
+---
 
-I chose a dataset related to **aircraft design and performance characteristics**. The project explores trends such as how factors like **wing span, fuselage length, altitude, and material type** relate to **operational life and durability**.
- data/              # Dataset(s) used in the analysis
- Final paper.Rmd    # R Markdown file (source code for analysis + slides)
- Final paper.html   # Rendered HTML presentation
- README.md          # Project description
+## 1. Project Overview
 
-## Key Features
+Aircraft design involves multiple geometric, structural, and operational parameters that influence aircraft performance, durability, and operational characteristics.
 
-* **Exploratory Data Analysis (EDA)**
+This project applies Exploratory Data Analysis (EDA) and statistical visualization techniques to an aircraft design dataset to investigate relationships between aircraft characteristics and performance-related variables.
 
-  * Summary statistics and distribution plots
-  * Correlation analysis
+The analysis focuses on parameters such as:
 
-* **Visualizations (6+ types)**
+- Wing span
+- Fuselage length
+- Operating altitude
+- Material type
+- Operational life and durability
 
-  * Scatter plots, histograms, boxplots, bar charts, line plots, correlation heatmap
+The objective is to identify patterns, explore relationships between variables, and communicate findings through statistical summaries and visualizations.
 
-* **Statistical Tests**
+## 2. Project Objectives
 
-  * ANOVA and Chi-square tests
+- Explore aircraft design and performance-related data.
+- Examine distributions and characteristics of important variables.
+- Investigate relationships between aircraft design parameters.
+- Perform correlation analysis to identify potential associations.
+- Create visualizations to communicate data patterns.
+- Interpret findings from an aerospace engineering perspective.
 
-* **Regression Analysis**
+## 3. Dataset Description
 
-  * Linear model exploring predictors of operational life
+The project uses the `aero.csv` dataset.
 
-* **Executive Summary & Conclusion**
+The analysis explores aircraft design and performance characteristics, including variables related to aircraft geometry, operating conditions, and material properties.
 
-  * Clear takeaways, practical implications, and next steps
+The README and project report should be consulted for the exact dataset definitions and variable descriptions.
 
+## 4. Methodology
 
-## Results Snapshot
+### Step 1: Data Importation
 
-* Aircraft with **greater wingspan** tended to show improved durability.
-* **Material type** significantly influenced operational life (ANOVA results).
-* Regression analysis highlighted **altitude and fuselage length** as strong predictors.
+The dataset was imported into R for analysis using the R Markdown workflow.
 
-## Tools Used
+### Step 2: Exploratory Data Analysis
 
-* **R** 
-* **R Markdown** 
+Descriptive statistics were used to understand the structure and distribution of the dataset.
 
-## Author
+### Step 3: Statistical Analysis
 
-Developed by *Saher Fatima Khalid* as part of the course final project.
+The project includes:
+- Summary statistics.
+- Distribution analysis.
+- Correlation analysis.
+- Exploration of relationships between aircraft design variables.
 
-## License
+### Step 4: Data Visualization
 
-This project is for academic purposes. You may use the code and structure for learning.
+Multiple visualizations were developed to identify patterns and communicate findings.
+
+The project presentation includes more than six visualization types.
+
+### Step 5: Engineering Interpretation
+
+The observed patterns were considered in relation to aircraft geometry, material characteristics, operating altitude, and aircraft performance.
+
+## 5. Key Areas of Investigation
+
+| Parameter | Analytical interest |
+|---|---|
+| Wing span | Aircraft geometric characteristics |
+| Fuselage length | Aircraft configuration |
+| Operating altitude | Operating conditions |
+| Material type | Structural and material characteristics |
+| Operational life | Durability-related patterns |
+
+## 6. Analytical Techniques
+
+- Exploratory Data Analysis (EDA)
+- Descriptive statistics
+- Distribution analysis
+- Correlation analysis
+- Statistical visualization
+- Engineering interpretation of data patterns
+
+## 7. Technologies Used
+
+- **R:** Statistical computing and data analysis.
+- **R Markdown:** Reproducible analytical reporting.
+- **ggplot2 / R visualization tools:** Graphical exploration and presentation.
+- **CSV:** Dataset storage and input.
+
+## 8. Repository Structure
+
+| File | Description |
+|---|---|
+| `aero.csv` | Aircraft design dataset |
+| `Final paper.Rmd` | R Markdown source code |
+| `Final-paper.html` | Rendered HTML analytical report |
+| `README.md` | Project documentation |
+
+## 9. Key Learning Outcomes
+
